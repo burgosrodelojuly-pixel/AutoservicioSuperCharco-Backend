@@ -16,7 +16,11 @@ import sena.edu.co.autoserviciosupercharco.model.Producto;
 import sena.edu.co.autoserviciosupercharco.service.ProductoService;
 
 @RestController
-@CrossOrigin(origins = {"http://localhost:5173", "http://localhost"})
+@CrossOrigin(origins = {
+	    "http://localhost:5173",
+	    "http://localhost:8080",
+	    "https://burgosrodelojuly-pixel.github.io"
+	})
 @RequestMapping("/productos")
 public class ProductoController {
 
